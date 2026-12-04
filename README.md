@@ -89,7 +89,6 @@ public class Score : MonoBehaviour
 ## OUTPUT:
 <img width="820" height="767" alt="WhatsApp Image 2026-12-04 at 11 04 00 AM" src="https://github.com/user-attachments/assets/accaf021-1340-4a5e-bca4-a26e83e4ecf7" />
 
-<img width="960" height="477" alt="WhatsApp Image 2026-12-04 at 11 35 58 AM" src="https://github.com/user-attachments/assets/53702405-ca6d-4589-9f62-ea2f0b3baf97" />
 
 
 
